@@ -97,7 +97,7 @@
         <title lang="zh">新闻联播</title>
     </programme>
     <programme channel="CCTV1综合" start="20261218193805 +0800" stop="20261218200700 +0800">
-        <title lang="zh">焦点访谈</title>
+        <title lang="zh">运筹帷幄谋大势 自信从容显担当</title>
     </programme>
     <programme channel="CCTV1综合" start="20261218200700 +0800" stop="20261218214910 +0800">
         <title lang="zh">宗师列传·先秦诸子传-庄子</title>
@@ -1327,7 +1327,7 @@
         <title lang="zh">天气预报</title>
     </programme>
     <programme channel="CCTV13新闻" start="20261218193805 +0800" stop="20261218200000 +0800">
-        <title lang="zh">运筹帷幄谋大事 自信从容显担当</title>
+        <title lang="zh">运筹帷幄谋大势 自信从容显担当</title>
     </programme>
     <programme channel="CCTV13新闻" start="20261218200000 +0800" stop="20261218210000 +0800">
         <title lang="zh">东方时空</title>
